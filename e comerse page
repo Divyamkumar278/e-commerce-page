@@ -1,0 +1,206 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub - Product Listing</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        /* Header */
+        header{
+            background:#222;
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            font-size:24px;
+            font-weight:600;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:500;
+        }
+
+        nav a:hover{
+            color:#ff9800;
+        }
+
+        /* Product Grid */
+        .products{
+            display:grid;
+            grid-template-columns:repeat(3, 1fr);
+            gap:25px;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            text-align:center;
+            padding-bottom:20px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            margin:15px 0 10px;
+        }
+
+        .price{
+            color:#ff5722;
+            font-size:18px;
+            font-weight:600;
+            margin-bottom:12px;
+        }
+
+        .buy-btn{
+            background:#ff9800;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:6px;
+            cursor:pointer;
+            font-size:15px;
+        }
+
+        .buy-btn:hover{
+            background:#e68900;
+        }
+
+        /* Footer */
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px){
+            .products{
+                grid-template-columns:repeat(2,1fr);
+            }
+
+            header{
+                flex-direction:column;
+                gap:10px;
+            }
+        }
+
+        @media (max-width: 480px){
+            .products{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <! --- divyamkumarchandaniya123@gmail.com-->
+
+    <!-- Header -->
+    <header>
+        <div class="logo">StyleHub</div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Product Section -->
+    <section class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-Shirt">
+            <h3>Classic T-Shirt</h3>
+            <p class="price">₹799</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Shoes">
+            <h3>Running Shoes</h3>
+            <p class="price">₹2,499</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Watch">
+            <h3>Smart Watch</h3>
+            <p class="price">₹3,999</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=600" alt="Jacket">
+            <h3>Winter Jacket</h3>
+            <p class="price">₹1,999</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Headphones">
+            <h3>Headphones</h3>
+            <p class="price">₹1,499</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Backpack">
+            <h3>Travel Backpack</h3>
+            <p class="price">₹1,299</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 StyleHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
